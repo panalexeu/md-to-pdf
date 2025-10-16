@@ -1,19 +1,22 @@
 {
-	"name": "n8n-nodes-<...>",
+	"name": "n8n-nodes-md-to-pdf",
 	"version": "0.1.0",
-	"description": "",
+	"description": "Convert markdown to PDF with ease—perfect for LLM-generated content.",
 	"license": "MIT",
 	"homepage": "",
 	"keywords": [
-		"n8n-community-node-package"
+		"n8n-community-node-package",
+		"md",
+		"pdf",
+		"llm"
 	],
 	"author": {
-		"name": "",
-		"email": ""
+		"name": "Oleksii Horchynskyi",
+		"email": "oleksahorch@gmail.com"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/<...>/n8n-nodes-<...>.git"
+		"url": "https://github.com/panalexeu/md-to-pdf.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
