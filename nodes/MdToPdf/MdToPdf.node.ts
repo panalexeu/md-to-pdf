@@ -58,10 +58,10 @@ export class MdToPdf implements INodeType {
                 filename = this.getNodeParameter('filename', itemIndex, 'default') as string;
                 filename += '.pdf';
 
-                // Generate PDF
+                // generate PDF
                 const pdf = await mdToPdf({content: mdContent});
                 const binaryData = await this.helpers.prepareBinaryData(
-                    pdf.content,
+                    Buffer.from(pdf.content), // TODO check why works only with this
                     filename,
                     'application/pdf'
                 );
